@@ -1,0 +1,7 @@
+Meu Projeto
+
+Primeiro projeto da aprendizagem
+
+Objetivo
+
+Aprender controle de versão.
